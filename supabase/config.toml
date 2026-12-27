@@ -1,0 +1,6 @@
+# Each function checks the signed-in user itself.
+[functions.identify-equipment]
+verify_jwt = false
+
+[functions.delete-account]
+verify_jwt = false

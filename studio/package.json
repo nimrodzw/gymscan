@@ -1,0 +1,1 @@
+{"name":"gymscan-studio","private":true,"type":"module","description":"Renders the GymScan exercise films","dependencies":{"playwright-core":"1.66.1","three":"0.172.0"}}

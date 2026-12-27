@@ -1,0 +1,1393 @@
+[
+ {
+  "id": "leg-press",
+  "name": "Leg press",
+  "aka": "45° leg press, sled press",
+  "zone": "Legs",
+  "kind": "Plate loaded",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors"
+  ],
+  "look": "A reclined seat facing a big angled foot plate on rails",
+  "setup": [
+   {
+    "title": "Set the backrest",
+    "body": "Pull the yellow pin and tilt the backrest so your hips stay down when your knees bend.",
+    "part": "back"
+   },
+   {
+    "title": "Load both sides evenly",
+    "body": "Slide equal plates on each side. The empty sled can already weigh 35 kg or more, so try it bare first.",
+    "part": "plates"
+   },
+   {
+    "title": "Find the safety handle",
+    "body": "Swing it in to lock the sled, out to release it. Know where it is before you push.",
+    "part": "safety"
+   },
+   {
+    "title": "Get in",
+    "body": "Hips and back flat on the pads, feet shoulder width in the middle of the plate."
+   }
+  ],
+  "use": [
+   "Press the sled up and turn the safety handle out.",
+   "Lower until your knees reach about 90°, with your hips still on the pad.",
+   "Push through your whole foot, and stop just before your knees lock."
+  ],
+  "mistakes": [
+   "Letting the lower back curl off the pad at the bottom",
+   "Snapping the knees straight at the top"
+  ],
+  "breath": "In as it lowers, out as you press.",
+  "sets": "3 × 10–12",
+  "level": 1,
+  "position": "lie",
+  "highRisk": "The sled is heavy and can fold you up if it drops.",
+  "dangers": [
+   {
+    "title": "Never lock your knees",
+    "body": "Keep a small bend at the top. Snapping them straight under a heavy load can badly injure the joint."
+   },
+   {
+    "title": "Keep your hips on the pad",
+    "body": "If they roll up at the bottom, your lower back is taking the load. Stop the sled sooner."
+   },
+   {
+    "title": "Turn the safety handles back in first",
+    "body": "Do it before you relax your legs or move your feet. Know where they are before the first rep."
+   },
+   {
+    "title": "Keep your whole foot on the plate",
+    "body": "Feet set too low or on tiptoe can slip off while the sled is moving."
+   }
+  ]
+ },
+ {
+  "id": "leg-extension",
+  "name": "Leg extension",
+  "aka": "quad extension, knee extension",
+  "zone": "Legs",
+  "kind": "Pin loaded",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "hipFlexors"
+  ],
+  "look": "An upright seat with a padded roller that sits on your shins",
+  "setup": [
+   {
+    "title": "Set the backrest",
+    "body": "Move it until your knees line up with the round pivot at the side of the machine.",
+    "part": "back"
+   },
+   {
+    "title": "Set the ankle roller",
+    "body": "It should rest just above your shoes, not halfway up your shin.",
+    "part": "ankle"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with something light.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Back against the pad, knees at the seat edge, hands on the side grips."
+   }
+  ],
+  "use": [
+   "Straighten your legs smoothly until they are almost level.",
+   "Hold for a moment and feel the front of your thighs.",
+   "Take two to three seconds to lower."
+  ],
+  "mistakes": [
+   "Kicking the weight up with a swing",
+   "Lifting your hips off the seat"
+  ],
+  "breath": "Out as you lift, in as you lower.",
+  "sets": "3 × 12–15",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t kick or snap your knees",
+    "body": "This machine puts a lot of force through the knee. Move slowly and keep it light."
+   },
+   {
+    "title": "Line your knee up with the pivot",
+    "body": "If it sits too far forward or back, the pad drags your joint sideways."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "leg-curl",
+  "name": "Seated leg curl",
+  "aka": "hamstring curl",
+  "zone": "Legs",
+  "kind": "Pin loaded",
+  "primary": [
+   "hamstrings"
+  ],
+  "secondary": [
+   "calves"
+  ],
+  "look": "A seat with a pad over the thighs and a roller behind the ankles",
+  "setup": [
+   {
+    "title": "Set the backrest",
+    "body": "Line your knees up with the round pivot at the side.",
+    "part": "back"
+   },
+   {
+    "title": "Set the ankle roller",
+    "body": "It goes behind your lower calf, just above the shoe.",
+    "part": "ankle"
+   },
+   {
+    "title": "Lock the thigh pad",
+    "body": "Bring it down until it is snug, so your legs stay put.",
+    "part": "thigh"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Legs out in front, resting on the roller, hands on the thigh pad grips."
+   }
+  ],
+  "use": [
+   "Pull your heels down and back under the seat.",
+   "Pause when your knees are fully bent.",
+   "Let the weight straighten your legs slowly."
+  ],
+  "mistakes": [
+   "Letting the stack slam between reps",
+   "Leaving the thigh pad loose"
+  ],
+  "breath": "Out as you curl, in as you return.",
+  "sets": "3 × 10–12",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t jerk to start",
+    "body": "A sudden pull is how hamstrings tear. Build up over the first second."
+   },
+   {
+    "title": "Keep hands off the moving arm",
+    "body": "Hold the handles, and keep fingers away from the hinge."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "hip-abduction",
+  "name": "Hip abduction",
+  "aka": "outer thigh machine, abductor",
+  "zone": "Glutes",
+  "kind": "Pin loaded",
+  "primary": [
+   "sideGlutes"
+  ],
+  "secondary": [
+   "glutes"
+  ],
+  "look": "A seat with two pads against the outside of your knees",
+  "setup": [
+   {
+    "title": "Set the start position",
+    "body": "Use the yellow lever to bring the leg arms close together.",
+    "part": "range"
+   },
+   {
+    "title": "Check the knee pads",
+    "body": "They press on the outside of your knees.",
+    "part": "knee"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Sit tall, feet on the rests, hands on the side grips."
+   }
+  ],
+  "use": [
+   "Push your knees apart as far as is comfortable.",
+   "Hold for one second at the widest point.",
+   "Resist the weight on the way back in."
+  ],
+  "mistakes": [
+   "Bouncing at the widest point",
+   "Rocking your body to help"
+  ],
+  "breath": "Out as you open, in as you close.",
+  "sets": "3 × 15–20",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Close the pads before you get out",
+    "body": "Bring your knees together slowly and let the stack rest before you move."
+   },
+   {
+    "title": "Don’t force the stretch",
+    "body": "Start from a width that feels easy. Sharp pain in the groin or hip means stop."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "hip-thrust",
+  "name": "Barbell hip thrust",
+  "aka": "glute bridge, hip thrust bench",
+  "zone": "Glutes",
+  "kind": "Free weight",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "sideGlutes",
+   "lowerBack"
+  ],
+  "look": "A low bench with a barbell and a thick pad around the bar",
+  "setup": [
+   {
+    "title": "Place the bench",
+    "body": "Put it against something solid. The edge should sit just under your shoulder blades.",
+    "part": "bench"
+   },
+   {
+    "title": "Pad the bar",
+    "body": "Wrap the thick pad around the middle so it does not dig into your hips.",
+    "part": "barpad"
+   },
+   {
+    "title": "Lock the plates",
+    "body": "Push a collar on each end. Learn the movement with an empty bar first.",
+    "part": "collar"
+   },
+   {
+    "title": "Get in",
+    "body": "Roll the bar into your hip crease. Feet flat and shoulder width."
+   }
+  ],
+  "use": [
+   "Tuck your chin and push through your heels.",
+   "Lift until your body is flat from shoulders to knees.",
+   "Squeeze your glutes for one second, then lower."
+  ],
+  "mistakes": [
+   "Arching the lower back instead of squeezing the glutes",
+   "Feet so far away that the hamstrings take over"
+  ],
+  "breath": "In at the bottom, out as you drive up.",
+  "sets": "3 × 8–12",
+  "level": 2,
+  "position": "lie",
+  "highRisk": "A loaded bar rolls over your body and the bench can slide.",
+  "dangers": [
+   {
+    "title": "Stop the bench from moving",
+    "body": "Push it against a wall or rack. If it slides mid rep, you fall with the bar on top of you."
+   },
+   {
+    "title": "Hold the bar the whole time",
+    "body": "Keep both hands on it so it can’t roll towards your stomach or down your thighs."
+   },
+   {
+    "title": "Don’t bend your back at the top",
+    "body": "Finish with ribs down and a flat body. Arching puts the weight into your lower back."
+   }
+  ]
+ },
+ {
+  "id": "cable-kickback",
+  "name": "Cable kickback",
+  "aka": "glute kickback, low pulley",
+  "zone": "Glutes",
+  "kind": "Cable",
+  "primary": [
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "sideGlutes"
+  ],
+  "look": "A cable tower with the pulley set low and an ankle strap",
+  "setup": [
+   {
+    "title": "Drop the pulley",
+    "body": "Pull the yellow pin and slide the pulley to the lowest hole.",
+    "part": "pulley"
+   },
+   {
+    "title": "Fasten the ankle strap",
+    "body": "Snug around your ankle, with the clip facing the machine.",
+    "part": "cuff"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with two or three plates.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Face the tower, hold the bar, and lean forward a little with a soft standing knee."
+   }
+  ],
+  "use": [
+   "Sweep your leg straight back and slightly up.",
+   "Stop when your hips want to tip, and squeeze.",
+   "Return slowly. Finish one side, then swap."
+  ],
+  "mistakes": [
+   "Swinging the leg",
+   "Arching your back to get higher"
+  ],
+  "breath": "Out as you kick back, in as you return.",
+  "sets": "3 × 12–15 each side",
+  "level": 1,
+  "position": "stand",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Check the strap and clip",
+    "body": "Tug both before you kick. If one gives way you can fall."
+   },
+   {
+    "title": "Hold the frame",
+    "body": "You are balancing on one leg. Move slowly and keep your lower back still."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "barbell-squat",
+  "name": "Barbell squat",
+  "aka": "squat rack, power rack, back squat",
+  "zone": "Legs",
+  "kind": "Free weight",
+  "primary": [
+   "quads",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings",
+   "adductors",
+   "lowerBack"
+  ],
+  "look": "A tall steel cage with a barbell resting on hooks",
+  "setup": [
+   {
+    "title": "Set the hooks",
+    "body": "Put the bar at mid chest height, so you bend a little to get under it.",
+    "part": "hooks"
+   },
+   {
+    "title": "Set the safety bars",
+    "body": "Just below the lowest point of your squat. They catch the bar if you can’t stand up.",
+    "part": "safety"
+   },
+   {
+    "title": "Lock the plates",
+    "body": "A collar on each end, every time.",
+    "part": "collar"
+   },
+   {
+    "title": "Get in",
+    "body": "Bar on your upper back, not your neck. Step back, feet just wider than your hips."
+   }
+  ],
+  "use": [
+   "Brace your middle, then sit down and slightly back.",
+   "Keep your heels down and knees in line with your toes.",
+   "Drive the floor away and stand tall."
+  ],
+  "mistakes": [
+   "Knees falling inward",
+   "Heels lifting off the floor"
+  ],
+  "breath": "Big breath in before you lower, out near the top.",
+  "sets": "3 × 6–10",
+  "level": 3,
+  "position": "stand",
+  "highRisk": "A failed rep puts the whole bar on you.",
+  "dangers": [
+   {
+    "title": "Set the safety bars every time",
+    "body": "Put them just below your lowest point. If you get stuck, sink down and let them take the weight."
+   },
+   {
+    "title": "Walk out backwards, never forwards",
+    "body": "Step back from the hooks to start. To finish, walk forward until the bar touches the uprights, then lower it."
+   },
+   {
+    "title": "Rest the bar on muscle, not your neck",
+    "body": "It belongs across your upper back. Pressure on the bones of your neck means it is too high."
+   },
+   {
+    "title": "Stop if your back rounds",
+    "body": "A rounded back under load is how people get hurt. Lower the weight or don’t go as deep."
+   }
+  ]
+ },
+ {
+  "id": "goblet-squat",
+  "name": "Goblet squat",
+  "aka": "kettlebell squat",
+  "zone": "Glutes",
+  "kind": "Free weight",
+  "primary": [
+   "glutes",
+   "quads"
+  ],
+  "secondary": [
+   "adductors",
+   "abs"
+  ],
+  "look": "A single kettlebell or dumbbell held at the chest",
+  "setup": [
+   {
+    "title": "Pick a kettlebell",
+    "body": "8 to 12 kg suits most people starting out.",
+    "part": "bell"
+   },
+   {
+    "title": "Grip the sides of the handle",
+    "body": "Hold it close to your chest with elbows pointing down.",
+    "part": "handle"
+   },
+   {
+    "title": "Take your stance",
+    "body": "Feet a little wider than your hips, toes turned out slightly."
+   }
+  ],
+  "use": [
+   "Sit straight down between your knees.",
+   "Keep your chest up and elbows inside your knees.",
+   "Push through your whole foot to stand, and squeeze your glutes."
+  ],
+  "mistakes": [
+   "Letting the weight drift away from your chest",
+   "Rushing the way down"
+  ],
+  "breath": "In on the way down, out on the way up.",
+  "sets": "3 × 10–12",
+  "level": 1,
+  "position": "stand",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Hold it so it can’t slip",
+    "body": "Dry your hands and grip both sides. Keep your toes out from under it when you pick it up."
+   },
+   {
+    "title": "Put it down with a straight back",
+    "body": "Squat down to lower it. Don’t bend over at the end when you are tired."
+   }
+  ]
+ },
+ {
+  "id": "dumbbell-rdl",
+  "name": "Dumbbell deadlift",
+  "aka": "Romanian deadlift, RDL",
+  "zone": "Glutes",
+  "kind": "Free weight",
+  "primary": [
+   "hamstrings",
+   "glutes"
+  ],
+  "secondary": [
+   "lowerBack",
+   "sideGlutes"
+  ],
+  "look": "Two dumbbells, used standing",
+  "setup": [
+   {
+    "title": "Pick two dumbbells",
+    "body": "Choose a pair you can hold for 12 reps without your grip slipping.",
+    "part": "dumbbell"
+   },
+   {
+    "title": "Take your stance",
+    "body": "Feet hip width, knees soft, weights against your thighs."
+   }
+  ],
+  "use": [
+   "Push your hips back as if closing a door behind you.",
+   "Slide the weights down your legs with a flat back.",
+   "Stop when your hamstrings feel tight, then stand by driving your hips forward."
+  ],
+  "mistakes": [
+   "Rounding the back",
+   "Turning it into a squat by bending the knees"
+  ],
+  "breath": "In as you hinge, out as you stand.",
+  "sets": "3 × 8–12",
+  "level": 2,
+  "position": "stand",
+  "highRisk": "Your lower back is easy to hurt if your form slips.",
+  "dangers": [
+   {
+    "title": "Stop when your back starts to round",
+    "body": "That is your lowest point, even if the weights are only at your knees."
+   },
+   {
+    "title": "Lift from the rack with bent knees",
+    "body": "Most people hurt their backs picking weights up or putting them down, not during the set."
+   },
+   {
+    "title": "Keep the weights close to your legs",
+    "body": "The further forward they drift, the harder they pull on your back."
+   }
+  ]
+ },
+ {
+  "id": "lat-pulldown",
+  "name": "Lat pulldown",
+  "aka": "pulldown machine",
+  "zone": "Back",
+  "kind": "Cable",
+  "primary": [
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "midBack",
+   "rearDelts"
+  ],
+  "look": "A seat under a long bar hanging from a cable",
+  "setup": [
+   {
+    "title": "Set the thigh pad",
+    "body": "Lower it until it holds your legs down firmly.",
+    "part": "thigh"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Take a wide grip",
+    "body": "Hold the bar just outside your shoulders, palms facing away. Stand up to reach it.",
+    "part": "bar"
+   },
+   {
+    "title": "Get in",
+    "body": "Sit down with the bar and tuck your thighs under the pad."
+   }
+  ],
+  "use": [
+   "Pull your shoulders down first, then your elbows.",
+   "Bring the bar to the top of your chest.",
+   "Let it rise slowly until your arms are long."
+  ],
+  "mistakes": [
+   "Pulling the bar behind your neck",
+   "Leaning far back and swinging"
+  ],
+  "breath": "Out as you pull, in as it rises.",
+  "sets": "3 × 8–12",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Never pull behind your neck",
+    "body": "It forces your shoulders into a weak position and the bar can hit your spine. Pull to your upper chest."
+   },
+   {
+    "title": "Don’t let go of the bar",
+    "body": "It flies up and the stack crashes down. Stand up with it, then guide it back."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "seated-row",
+  "name": "Seated cable row",
+  "aka": "low row",
+  "zone": "Back",
+  "kind": "Cable",
+  "primary": [
+   "midBack",
+   "lats"
+  ],
+  "secondary": [
+   "biceps",
+   "rearDelts"
+  ],
+  "look": "A long low bench with foot plates and a V-shaped handle",
+  "setup": [
+   {
+    "title": "Find the foot plates",
+    "body": "Both feet flat, knees slightly bent.",
+    "part": "feet"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Take the handle",
+    "body": "Bend your knees to reach it, then slide back. Don’t lift it with a rounded back.",
+    "part": "handle"
+   },
+   {
+    "title": "Get in",
+    "body": "Sit tall with your arms long and chest up."
+   }
+  ],
+  "use": [
+   "Pull the handle to your stomach.",
+   "Squeeze your shoulder blades together.",
+   "Reach forward again under control."
+  ],
+  "mistakes": [
+   "Rocking back and forth",
+   "Shrugging your shoulders to your ears"
+  ],
+  "breath": "Out as you pull, in as you reach.",
+  "sets": "3 × 10–12",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t round forward to reach",
+    "body": "Keep your back tall as the handle goes away from you, and bend your knees to pick it up."
+   },
+   {
+    "title": "Check the clip is closed",
+    "body": "Give the handle a gentle tug first. A loose clip can snap back at your face."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "chest-press",
+  "name": "Chest press machine",
+  "aka": "seated press",
+  "zone": "Chest",
+  "kind": "Pin loaded",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "frontDelts",
+   "triceps"
+  ],
+  "look": "An upright seat with two handles at chest height",
+  "setup": [
+   {
+    "title": "Set the seat height",
+    "body": "The handles should line up with the middle of your chest.",
+    "part": "seat"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Check your grip",
+    "body": "Wrists straight and stacked over your forearms.",
+    "part": "handle"
+   },
+   {
+    "title": "Get in",
+    "body": "Back flat on the pad and feet planted."
+   }
+  ],
+  "use": [
+   "Press forward until your arms are nearly straight.",
+   "Pause without locking your elbows.",
+   "Come back until your hands are level with your chest."
+  ],
+  "mistakes": [
+   "Shoulders rolling forward",
+   "Seat too low, so you press upward"
+  ],
+  "breath": "Out as you press, in as you return.",
+  "sets": "3 × 8–12",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t start with elbows far behind you",
+    "body": "That deep stretch strains the front of your shoulders. Move the start position forward."
+   },
+   {
+    "title": "Bring the handles back under control",
+    "body": "Letting them fly back can wrench your shoulders."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "bench-press",
+  "name": "Barbell bench press",
+  "aka": "flat bench",
+  "zone": "Chest",
+  "kind": "Free weight",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "frontDelts",
+   "triceps"
+  ],
+  "look": "A flat bench with a barbell on two uprights",
+  "setup": [
+   {
+    "title": "Set the hooks",
+    "body": "You should reach the bar with slightly bent arms.",
+    "part": "hooks"
+   },
+   {
+    "title": "Lock the plates",
+    "body": "Use collars, and ask someone to spot you for anything heavy.",
+    "part": "collar"
+   },
+   {
+    "title": "Check the bench",
+    "body": "Your eyes should sit right under the bar when you lie down.",
+    "part": "bench"
+   },
+   {
+    "title": "Get in",
+    "body": "Feet flat, shoulder blades pulled together, hands just wider than your shoulders."
+   }
+  ],
+  "use": [
+   "Unrack and hold the bar over your shoulders.",
+   "Lower it to mid chest with your elbows slightly tucked.",
+   "Press up and slightly back."
+  ],
+  "mistakes": [
+   "Bouncing the bar off your chest",
+   "Lifting alone with no spotter or safeties"
+  ],
+  "breath": "In as it lowers, out as you press.",
+  "sets": "3 × 6–10",
+  "level": 3,
+  "position": "lie",
+  "highRisk": "You can be trapped under the bar.",
+  "dangers": [
+   {
+    "title": "Never bench heavy alone",
+    "body": "Use a spotter, or safety arms set just below chest height. With neither, use the chest press machine instead."
+   },
+   {
+    "title": "Wrap your thumbs around the bar",
+    "body": "With thumbs on the same side as your fingers, the bar can roll out of your hands onto your chest or neck."
+   },
+   {
+    "title": "Lower to your chest, not your neck",
+    "body": "The bar should touch around the middle of your chest, with your wrists straight above your elbows."
+   },
+   {
+    "title": "Take plates off evenly",
+    "body": "Emptying one side first can flip the bar off the rack. Swap one plate at a time from each side."
+   }
+  ]
+ },
+ {
+  "id": "pec-deck",
+  "name": "Pec deck",
+  "aka": "chest fly machine, butterfly",
+  "zone": "Chest",
+  "kind": "Pin loaded",
+  "primary": [
+   "chest"
+  ],
+  "secondary": [
+   "frontDelts"
+  ],
+  "look": "A seat between two tall arms that swing together",
+  "setup": [
+   {
+    "title": "Set the seat height",
+    "body": "Your hands should be level with your chest.",
+    "part": "seat"
+   },
+   {
+    "title": "Set the start position",
+    "body": "Use the yellow knobs so you feel a gentle stretch, never a strain.",
+    "part": "range"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Back on the pad and elbows slightly bent."
+   }
+  ],
+  "use": [
+   "Hug the handles together in a wide arc.",
+   "Squeeze your chest when they meet.",
+   "Open slowly until your hands are level with your chest."
+  ],
+  "mistakes": [
+   "Letting the arms fly back too far",
+   "Bending and pressing with the elbows"
+  ],
+  "breath": "Out as you close, in as you open.",
+  "sets": "3 × 12–15",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t let your arms go past your body",
+    "body": "The weight can pull your shoulders too far open. Set the start position so your hands stay in view."
+   },
+   {
+    "title": "Go lighter than you think",
+    "body": "Your arms are long levers here, so a small stack feels heavy on the shoulder."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "shoulder-press",
+  "name": "Shoulder press machine",
+  "aka": "overhead press",
+  "zone": "Shoulders",
+  "kind": "Pin loaded",
+  "primary": [
+   "frontDelts",
+   "sideDelts"
+  ],
+  "secondary": [
+   "triceps",
+   "traps"
+  ],
+  "look": "An upright seat with handles beside your shoulders",
+  "setup": [
+   {
+    "title": "Set the seat height",
+    "body": "Handles start level with your chin or just below.",
+    "part": "seat"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with less than you think.",
+    "part": "pin"
+   },
+   {
+    "title": "Check your grip",
+    "body": "Hands just wider than your shoulders, wrists straight.",
+    "part": "handle"
+   },
+   {
+    "title": "Get in",
+    "body": "Back flat on the pad, feet wide."
+   }
+  ],
+  "use": [
+   "Press straight up without locking your elbows.",
+   "Pause at the top.",
+   "Lower until your hands are beside your chin."
+  ],
+  "mistakes": [
+   "Arching your back off the pad",
+   "Shrugging as you press"
+  ],
+  "breath": "Out as you press, in as you lower.",
+  "sets": "3 × 8–12",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Stop if your shoulder pinches",
+    "body": "Try a narrower or palms-in grip. Pushing through a pinch makes it worse."
+   },
+   {
+    "title": "Keep your back on the pad",
+    "body": "Arching to push more weight loads your lower back. Go lighter instead."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "dumbbell-curl",
+  "name": "Dumbbell curl",
+  "aka": "biceps curl, dumbbell rack",
+  "zone": "Arms",
+  "kind": "Free weight",
+  "primary": [
+   "biceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "look": "Two dumbbells from the rack",
+  "setup": [
+   {
+    "title": "Pick two dumbbells",
+    "body": "Choose a weight you can lift without swinging.",
+    "part": "dumbbell"
+   },
+   {
+    "title": "Take your stance",
+    "body": "Stand tall, palms forward, elbows by your ribs."
+   }
+  ],
+  "use": [
+   "Curl the weights up and keep your elbows still.",
+   "Squeeze at the top.",
+   "Take three seconds to lower."
+  ],
+  "mistakes": [
+   "Swinging your hips",
+   "Elbows drifting forward"
+  ],
+  "breath": "Out as you curl, in as you lower.",
+  "sets": "3 × 10–12",
+  "level": 1,
+  "position": "stand",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t swing the weight up",
+    "body": "Throwing your hips forward strains your lower back. If you need to swing, go lighter."
+   },
+   {
+    "title": "Mind your feet and your neighbours",
+    "body": "Leave an arm’s length around you, and put weights back on the rack so nobody trips."
+   }
+  ]
+ },
+ {
+  "id": "triceps-pushdown",
+  "name": "Triceps pushdown",
+  "aka": "cable pushdown, high pulley",
+  "zone": "Arms",
+  "kind": "Cable",
+  "primary": [
+   "triceps"
+  ],
+  "secondary": [
+   "forearms"
+  ],
+  "look": "A cable tower with a short bar hanging from the top",
+  "setup": [
+   {
+    "title": "Raise the pulley",
+    "body": "Pull the yellow pin and slide it above head height.",
+    "part": "pulley"
+   },
+   {
+    "title": "Clip on a short bar",
+    "body": "Hold it with palms down, hands shoulder width.",
+    "part": "bar"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a weight you could lift 15 times.",
+    "part": "pin"
+   },
+   {
+    "title": "Take your stance",
+    "body": "One small step back, elbows pinned to your sides."
+   }
+  ],
+  "use": [
+   "Push the bar down until your arms are straight.",
+   "Hold for one second.",
+   "Let it rise only as far as your elbows stay still."
+  ],
+  "mistakes": [
+   "Elbows flaring out",
+   "Leaning your bodyweight on the bar"
+  ],
+  "breath": "Out as you push, in as it rises.",
+  "sets": "3 × 10–15",
+  "level": 1,
+  "position": "stand",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Keep your face back from the bar",
+    "body": "If your grip slips the bar shoots up. Stand a small step back and bring it up slowly."
+   },
+   {
+    "title": "Check the clip is closed",
+    "body": "Pull gently on the bar before you add weight."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "ab-crunch",
+  "name": "Ab crunch machine",
+  "aka": "seated crunch",
+  "zone": "Core",
+  "kind": "Pin loaded",
+  "primary": [
+   "abs"
+  ],
+  "secondary": [
+   "obliques",
+   "hipFlexors"
+  ],
+  "look": "A seat with handles near your head and a roller for your feet",
+  "setup": [
+   {
+    "title": "Set the seat height",
+    "body": "The back pad should sit behind your shoulder blades.",
+    "part": "seat"
+   },
+   {
+    "title": "Hook your feet",
+    "body": "Tuck them behind the roller.",
+    "part": "feet"
+   },
+   {
+    "title": "Pick your weight",
+    "body": "Slide the yellow pin fully into the stack. Start with a light weight.",
+    "part": "pin"
+   },
+   {
+    "title": "Get in",
+    "body": "Hold the handles lightly beside your collarbones."
+   }
+  ],
+  "use": [
+   "Curl your ribs down toward your hips.",
+   "Hold and breathe out fully.",
+   "Come up slowly without letting go of the tension."
+  ],
+  "mistakes": [
+   "Pulling with your arms",
+   "Bending at the hips instead of the stomach"
+  ],
+  "breath": "Out as you curl down, in as you rise.",
+  "sets": "3 × 12–15",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t pull on your neck or arms",
+    "body": "Curl from your stomach. Yanking the handles strains the neck."
+   },
+   {
+    "title": "Skip it with a bad back or bone thinning",
+    "body": "Bending your spine under load can make both worse. Ask your doctor or physio first."
+   },
+   {
+    "title": "Keep fingers clear of the weights",
+    "body": "Never touch the stack or move the pin while the weights are up or anyone is using it."
+   }
+  ]
+ },
+ {
+  "id": "back-extension",
+  "name": "Back extension",
+  "aka": "hyperextension, 45° bench",
+  "zone": "Core",
+  "kind": "Bodyweight",
+  "primary": [
+   "lowerBack",
+   "glutes"
+  ],
+  "secondary": [
+   "hamstrings"
+  ],
+  "look": "An angled bench with hip pads and ankle rollers",
+  "setup": [
+   {
+    "title": "Set the hip pads",
+    "body": "The top edge sits just below your hip bones, so you can fold freely.",
+    "part": "hip"
+   },
+   {
+    "title": "Hook your ankles",
+    "body": "Heels under the rollers and feet flat on the plate.",
+    "part": "ankle"
+   },
+   {
+    "title": "Get in",
+    "body": "Cross your arms over your chest and make one straight line."
+   }
+  ],
+  "use": [
+   "Fold forward from your hips.",
+   "Squeeze your glutes to come back up.",
+   "Stop when your body is straight."
+  ],
+  "mistakes": [
+   "Arching past straight at the top",
+   "Dropping down fast"
+  ],
+  "breath": "In as you lower, out as you rise.",
+  "sets": "3 × 10–15",
+  "level": 1,
+  "position": "lie",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t bend backwards at the top",
+    "body": "Stop when your body is straight. Going past that squeezes the joints in your lower back."
+   },
+   {
+    "title": "Hook your feet before you lean",
+    "body": "Check both ankles are locked under the pads, or you can tip forward onto your head."
+   },
+   {
+    "title": "Come up slowly at the end",
+    "body": "Hanging head down can make you dizzy. Hold the handles for a moment before you step off."
+   }
+  ]
+ },
+ {
+  "id": "treadmill",
+  "name": "Treadmill incline walk",
+  "aka": "running machine",
+  "zone": "Cardio",
+  "kind": "Cardio",
+  "primary": [
+   "glutes",
+   "calves"
+  ],
+  "secondary": [
+   "hamstrings",
+   "quads"
+  ],
+  "look": "A moving belt with a screen in front",
+  "setup": [
+   {
+    "title": "Clip on the safety cord",
+    "body": "It stops the belt if you slip.",
+    "part": "safety"
+   },
+   {
+    "title": "Start slow on the screen",
+    "body": "Stand on the side rails and begin at about 3 km/h.",
+    "part": "console"
+   },
+   {
+    "title": "Raise the incline",
+    "body": "5 to 8% makes your glutes work much harder.",
+    "part": "incline"
+   },
+   {
+    "title": "Step on",
+    "body": "Walk in the middle of the belt and look ahead."
+   }
+  ],
+  "use": [
+   "Take long, relaxed steps and land on your heel.",
+   "Push the belt away behind you.",
+   "Swing your arms and let go of the rails."
+  ],
+  "mistakes": [
+   "Hanging on to the handrails",
+   "Stepping off while the belt is moving"
+  ],
+  "breath": "You should be able to talk in short sentences.",
+  "sets": "15–25 minutes",
+  "level": 1,
+  "position": "stand",
+  "highRisk": "Falls on a moving belt are quick and can be serious.",
+  "dangers": [
+   {
+    "title": "Clip on the safety cord",
+    "body": "It stops the belt if you slip. Most people skip it, and it takes two seconds."
+   },
+   {
+    "title": "Start with your feet on the side rails",
+    "body": "Never stand on the belt while it starts, and never step onto one already running."
+   },
+   {
+    "title": "Stop the belt before you get off",
+    "body": "Wait until it is fully still. Don’t turn round or look down at your phone while it moves."
+   },
+   {
+    "title": "Leave space behind you",
+    "body": "A wall or another machine right behind the belt can trap you if you fall. Keep children away."
+   }
+  ]
+ },
+ {
+  "id": "bike",
+  "name": "Exercise bike",
+  "aka": "upright bike, spin bike",
+  "zone": "Cardio",
+  "kind": "Cardio",
+  "primary": [
+   "quads"
+  ],
+  "secondary": [
+   "glutes",
+   "hamstrings",
+   "calves"
+  ],
+  "look": "A fixed bicycle with a heavy front wheel",
+  "setup": [
+   {
+    "title": "Set the saddle height",
+    "body": "Level with your hip bone when you stand next to it.",
+    "part": "seat"
+   },
+   {
+    "title": "Set the handlebars",
+    "body": "High enough that your back is comfortable.",
+    "part": "bars"
+   },
+   {
+    "title": "Find the resistance knob",
+    "body": "Turn right for harder. Many bikes also stop the wheel when you push it down.",
+    "part": "resist"
+   },
+   {
+    "title": "Get on",
+    "body": "Your knee should keep a slight bend at the bottom."
+   }
+  ],
+  "use": [
+   "Pedal in smooth circles.",
+   "Keep your knees pointing forward.",
+   "Add resistance before you add speed."
+  ],
+  "mistakes": [
+   "Saddle too low, which strains the knees",
+   "Bouncing because there is no resistance"
+  ],
+  "breath": "Steady and rhythmic.",
+  "sets": "15–25 minutes",
+  "level": 1,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Know how to stop it",
+    "body": "On a spin bike the pedals keep turning. Press the resistance knob down to brake, and don’t pull your feet out while they move."
+   },
+   {
+    "title": "Tuck in laces and loose clothing",
+    "body": "They can wrap round the pedal. Check that the seat post is locked too."
+   }
+  ]
+ },
+ {
+  "id": "rower",
+  "name": "Rowing machine",
+  "aka": "rower, ergometer",
+  "zone": "Cardio",
+  "kind": "Cardio",
+  "primary": [
+   "lats",
+   "midBack",
+   "quads"
+  ],
+  "secondary": [
+   "hamstrings",
+   "glutes",
+   "biceps"
+  ],
+  "look": "A long rail with a sliding seat and a big fan or tank",
+  "setup": [
+   {
+    "title": "Strap your feet",
+    "body": "The strap crosses the widest part of your shoe.",
+    "part": "feet"
+   },
+   {
+    "title": "Set the damper",
+    "body": "3 to 5 is right for most people. Higher is not better.",
+    "part": "damper"
+   },
+   {
+    "title": "Take the handle",
+    "body": "Relaxed grip, wrists flat.",
+    "part": "handle"
+   },
+   {
+    "title": "Get on",
+    "body": "Shins upright, arms long, leaning slightly forward."
+   }
+  ],
+  "use": [
+   "Push with your legs first.",
+   "Then lean back slightly, and pull to your ribs.",
+   "Return in reverse: arms, body, legs."
+  ],
+  "mistakes": [
+   "Pulling with the arms before the legs push",
+   "Rushing forward on the slide"
+  ],
+  "breath": "Out on the drive, in on the return.",
+  "sets": "10–15 minutes",
+  "level": 2,
+  "position": "sit",
+  "highRisk": null,
+  "dangers": [
+   {
+    "title": "Don’t round your lower back",
+    "body": "Sit tall and push with your legs first. Most rowing injuries are to the back."
+   },
+   {
+    "title": "Guide the handle home",
+    "body": "Letting go sends it flying into the machine. Keep long hair and loose tops away from the slide."
+   }
+  ]
+ }
+]

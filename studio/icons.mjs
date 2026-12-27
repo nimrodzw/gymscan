@@ -1,0 +1,9 @@
+// App icon, splash mark and favicon, drawn as SVG: a scan frame around a loaded bar.
+import {chromium} from 'playwright-core';import fs from 'node:fs';
+const mark=(c,p,b,p2=p)=>`<g fill="none" stroke="${c}" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"><path d="M250 380V290a40 40 0 0 1 40-40h90M644 250h90a40 40 0 0 1 40 40v90M774 644v90a40 40 0 0 1-40 40h-90M380 774h-90a40 40 0 0 1-40-40v-90"/></g>
+<rect x="330" y="494" width="364" height="36" rx="18" fill="${b}"/><g fill="${p}"><rect x="372" y="402" width="52" height="220" rx="22"/><rect x="600" y="402" width="52" height="220" rx="22"/></g><g fill="${p2}"><rect x="318" y="446" width="38" height="132" rx="17"/><rect x="668" y="446" width="38" height="132" rx="17"/></g>`;
+const svg=(size,body,scale=1,bg='')=>`<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 1024 1024"><defs><radialGradient id="g" cx=".5" cy=".38" r=".8"><stop offset="0" stop-color="#17616A"/><stop offset="1" stop-color="#0B2A2F"/></radialGradient></defs>${bg}<g transform="translate(512 512) scale(${scale}) translate(-512 -512)">${body}</g></svg>`;
+const full='<rect width="1024" height="1024" fill="url(#g)"/>',colour=mark('#FFC02E','#FF5A3C','#F2F7F6','#C2432D'),A='../app/assets/';
+const b=await chromium.launch({channel:'chrome'}),p=await b.newPage();
+for(const [f,s,h] of [['icon.png',1024,svg(1024,colour,1.2,full)],['android-icon-foreground.png',1024,svg(1024,colour,.95)],['android-icon-monochrome.png',1024,svg(1024,mark('#fff','#fff','#fff'),.95)],['splash-icon.png',1024,svg(1024,colour,1.5)],['favicon.png',64,svg(64,colour,1.45,'<rect width="1024" height="1024" rx="220" fill="#0B2A2F"/>')]]){await p.setViewportSize({width:s,height:s});await p.setContent(`<body style="margin:0;background:transparent">${h}`);await p.screenshot({path:A+f,omitBackground:true})}
+await b.close();fs.rmSync(A+'android-icon-background.png',{force:true});

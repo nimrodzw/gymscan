@@ -1,0 +1,51 @@
+[
+ {
+  "title": "Stop straight away if you feel",
+  "tone": "stop",
+  "items": [
+   "Chest pain, pressure or tightness",
+   "Dizzy, faint or suddenly very short of breath",
+   "Sharp pain, a pop, or numbness in an arm or leg"
+  ],
+  "foot": "Chest pain, collapse or trouble breathing that doesn’t ease quickly is an emergency. Call your local emergency number and tell gym staff."
+ },
+ {
+  "title": "The mistakes that hurt people most",
+  "items": [
+   "Adding weight faster than their form can keep up",
+   "Lifting a barbell alone with no safety bars or spotter",
+   "Holding their breath through a hard rep. Breathe out as you push",
+   "Rounding their back to pick weights up off the floor",
+   "Skipping the collars, so plates slide off one side",
+   "Letting go of a handle while the weight is up"
+  ]
+ },
+ {
+  "title": "Check before every set",
+  "items": [
+   "The pin is pushed all the way in",
+   "Seats and pads are locked. Give them a push",
+   "Cables, clips and straps are not frayed or loose",
+   "Nobody is standing close, children included"
+  ],
+  "foot": "If something looks broken, don’t use it. Tell the staff."
+ },
+ {
+  "title": "Your first few weeks",
+  "items": [
+   "Warm up for five minutes, then do one very light set",
+   "Stop each set while you could still do two or three more",
+   "Rest a muscle for a day or two before training it again",
+   "Drink water, and ask staff to show you anything you’re unsure of"
+  ],
+  "foot": "Feeling sore for a few days is normal. Severe pain or swelling, weakness, or dark, cola-coloured urine is not. Get medical help the same day."
+ },
+ {
+  "title": "Talk to a doctor first if you",
+  "items": [
+   "Have a heart condition, high blood pressure or diabetes",
+   "Are pregnant or gave birth recently",
+   "Have an injury, had surgery lately, or have been told you have weak bones"
+  ]
+ }
+]
